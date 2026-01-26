@@ -6,7 +6,7 @@ If any of these projects interest you, reach out and let me know what you’re b
 
 ---
 
-## 🛠️ Tech Stack
+### Tech Stack
 
 ![Python](https://img.shields.io/badge/-Python-000?&logo=Python) ![C++](https://img.shields.io/badge/-C%2B%2B-000?&logo=C%2B%2B&logoColor=00599C) ![Bash](https://img.shields.io/badge/-Bash-000?&logo=GNU-Bash) ![ROS](https://img.shields.io/badge/-ROS-000?&logo=ROS) ![Gazebo](https://img.shields.io/badge/-Gazebo-000?&logo=Gazebo) ![Unity](https://img.shields.io/badge/-Unity-000?&logo=Unity) ![Docker](https://img.shields.io/badge/-Docker-000?&logo=Docker) ![Git](https://img.shields.io/badge/-Git-000?&logo=Git) ![GitHub](https://img.shields.io/badge/-GitHub-000?&logo=GitHub)
 
